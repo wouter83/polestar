@@ -527,6 +527,15 @@ step Collin Mauren
   level 20 only Warlock
   accept 1716 only Warlock                -- Gakin the Darkbinder: Takar the Seer in the Barrens takes it, later
 
+step Shoni the Shilent
+  when dungeon "Gnomeregan"
+  when level>=20
+  when !onquest 2928
+  when !turnedin 2928
+  zone Stormwind City
+  tip For a Gnomeregan run: Shoni the Shilent in Stormwind's Dwarven District, if you did not take her quest on the last visit.
+  accept 2928                                 -- Gyrodrillmatic Excavationators
+
 step Stormwind: Dalaran quests
   when dungeon "City of Dalaran"
   when level>=24
