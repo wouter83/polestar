@@ -432,6 +432,14 @@ step Ironforge
   train class only Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock
   vendor nearest
 
+step Tinkmaster Overspark
+  when dungeon "Gnomeregan"
+  when onquest 2923
+  zone Ironforge
+  tip Brother Sarno's letter goes to Tinkmaster Overspark in Tinker Town.
+  turnin 2923                                 -- Tinkmaster Overspark
+  accept 2922                                 -- Save Techbot's Brain!
+
 step Ironforge: Gnomeregan quests
   when dungeon "Gnomeregan"
   when level>=20
@@ -439,6 +447,14 @@ step Ironforge: Gnomeregan quests
   tip For a Gnomeregan run (levels 25-34): Gnoarn and High Tinker Mekkatorque in Tinker Town each have a quest for it.
   accept 2927                                 -- Gnoarn: The Day After
   accept 2929                                 -- High Tinker Mekkatorque: The Grand Betrayal
+
+step Ironforge: more Gnomeregan quests
+  when dungeon "Gnomeregan"
+  when level>=25
+  zone Ironforge
+  tip Klockmort Spannerspan and Master Mechanic Castpipe stand in Tinker Town too.
+  accept 2924                                 -- Klockmort Spannerspan: Essential Artificials
+  accept 2930                                 -- Master Mechanic Castpipe: Data Rescue
 
 step Buliwyf Stonehand
   only Warrior

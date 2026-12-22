@@ -499,6 +499,67 @@ step Gryan Stoutmantle
   tip Back north to Gryan Stoutmantle.
   turnin 155                                  -- Gryan Stoutmantle
 
+step Fly to Stormwind: Alba's dynamite
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92748
+  zone Westfall
+  tip For your Deadmines run: Alba Fairmoon's last quest, Destruction in Deadmines, opens after a few errands in Stormwind. Fly there now and back to Sentinel Hill before the run.
+  fly "Stormwind"
+
+step Sprite Jumpsprocket
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92748
+  zone Stormwind City
+  tip Sprite Jumpsprocket stands in the Dwarven District; Shoni the Shilent and Wilder Thistlenettle are close by and also have quests for the Deadmines.
+  turnin 92748                                -- Sprite Jumpsprocket
+  accept 92749                                -- A Dynamite Plan
+  accept 92750                                -- Detonation at a Distance
+  accept 2040                                 -- Shoni the Shilent: Underground Assault
+  accept 168                                  -- Wilder Thistlenettle: Collecting Memories
+  accept 167                                  -- Wilder Thistlenettle: Oh Brother...
+
+step Rough Dynamite
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92749
+  zone Stormwind City
+  tip A Dynamite Plan wants 10 Rough Dynamite. Buy them at the Auction House, or make them yourself with Engineering.
+  collect 4358 x10 quest 92749 @61.2,71.3 map 1453 -- Rough Dynamite: the Auction House
+
+step Jasper Fel
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92750
+  zone Stormwind City
+  turnin 92750                                -- Jasper Fel, Old Town
+  accept 92751                                -- Jasper Fel
+
+step Sprite Jumpsprocket
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92751
+  zone Stormwind City
+  turnin 92749                                -- Sprite Jumpsprocket
+  turnin 92751
+  accept 92752                                -- Explosive Consultation, for Alba Fairmoon
+  fly "Sentinel Hill"
+
+step Alba Fairmoon
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92752
+  zone Westfall
+  turnin 92752                                -- Alba Fairmoon
+  accept 92753                                -- Destruction in Deadmines
+
 step Deadmines quests
   when turnedin 65
   when dungeon "The Deadmines"
