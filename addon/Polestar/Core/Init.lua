@@ -36,7 +36,7 @@ ns.routesBeta = false
 -- The Dungeons hub (its pages, Pick up and Hand in guides, For your level)
 -- is not part of it. Read at call time: a test turns it on with
 -- `Polestar.dungeonRoute = true` before login.
-ns.dungeonRoute = false
+ns.dungeonRoute = true -- fork: Dungeons in my route on (upstream ships false)
 
 -- The pack docs online: the TOC's X-Website (the public repository, added at
 -- publication) plus the path of docs/PACKS.md. nil without that field.
