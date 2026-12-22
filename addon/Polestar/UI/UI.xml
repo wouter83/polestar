@@ -33,6 +33,7 @@
 	<Script file="OtherTab.lua"/>
 	<Script file="ClassToast.lua"/>
 	<Script file="DungeonToast.lua"/>
+	<Script file="MissedQuests.lua"/>
 	<Script file="SpellCards.lua"/>
 	<Script file="UpdateCard.lua"/>
 	<Script file="AuctionBuys.lua"/>
