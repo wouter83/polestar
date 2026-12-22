@@ -4166,7 +4166,7 @@ do
 				{
 					title = "{area:2797}",
 					note = "{area:2797} is a dungeon for a group of five, about levels 22 to 30, and a full run takes about an hour. The way in is the sunken ruins at the north end of the strand: go down the stairs into the pit, swim through the tunnels under the wall, past the blue crystals, to the portal.\nInside: the naga and the satyrs drop the Corrupted Brain Stems for Gershala. {npc:4787}, by a campfire in an underwater side room off Ghamoo-ra's room, has a quest for {zone:1457}, which this route leaves to the Dungeons page.",
-					when = { { k = "dungeon", name = "Blackfathom Deeps", map = 48 }, { k = "level", op = ">=", n = 25, frac = 0.2 }, { k = "onquest", q = { 1275 } } },
+					when = { { k = "dungeon", name = "Blackfathom Deeps", map = 48 }, { k = "level", op = ">=", n = 23 }, { k = "onquest", q = { 1275 } } },
 					goals = {
 						{ t = "enter", location = "Blackfathom Deeps", area = 2797, map = 1440, x = 14.5, y = 14.2, f = "e" },
 						{ t = "collect", quest = 1275, title = "Researching the Corruption", item = 5952, itemName = "Corrupted Brain Stem", count = 8, oi = 1, map = 1440, x = 13.28, y = 12.62, z = -13.1, f = "e", spotsPacked = "13.23,13.11,-18,18;13.5,12.1,-9.6,24,4,,21;13.8,9.4,-16.1,79,12,,22;15.3,10.9,-7.1,54,6,,22;17,11.4,-27.8,42,5,,22", note = "{quest:1275}: Corrupted Brain Stems", from = "Fallenroot Satyr", fromKind = "npc", fromRank = 1, fromAlso = "Fallenroot Rogue", fromId = 4788, fromAlsoId = 4789, fromMore = 2, fromNpcs = { { npc = 4788, npcName = "Fallenroot Satyr" }, { npc = 4789, npcName = "Fallenroot Rogue" }, { npc = 4802, npcName = "Blackfathom Tide Priestess" }, { npc = 4803, npcName = "Blackfathom Oracle" } }, group = { kind = "elite", lvl = 22, rank = 1 }, carriedTo = "forever/alliance/06-wetlands" },
@@ -5830,7 +5830,7 @@ do
 				{
 					title = "{npc:1268}",
 					note = "Your {area:133} run: out of {zone:1455}'s gate and down the road to {area:131}. {npc:1268} stands by the inn.",
-					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 31 }, { k = "onquest", q = { 2927 } } },
+					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 30 }, { k = "onquest", q = { 2927 } } },
 					goals = {
 						{ t = "turnin", quest = 2927, title = "The Day After", npc = 1268, npcName = "Ozzie Togglevolt", map = 1426, x = 45.89, y = 49.39, z = 395.4, f = "e", note = "{npc:1268}, {area:131}" },
 						{ t = "accept", quest = 2926, title = "Gnogaine", npc = 1268, npcName = "Ozzie Togglevolt", minLevel = 20, qlvl = 27, pre = { 2927 }, preTitles = { [2927] = "The Day After" }, map = 1426, x = 45.89, y = 49.39, z = 395.4, f = "e", note = "{quest:2926}" },
@@ -5839,7 +5839,7 @@ do
 				{
 					title = "Outside {area:133}",
 					note = "West along the road to {area:133}. {npc:6231} roams outside the front gate: his Memory Core is for {npc:7944}. Ozzie's Leaden Collection Phial is filled from the irradiated gnomes outside the entrance.",
-					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 31 } },
+					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 30 } },
 					goals = {
 						{ t = "collect", quest = 2922, title = "Save Techbot's Brain!", item = 9277, itemName = "Techbot's Memory Core", count = 1, oi = 1, map = 1426, x = 19.78, y = 31.93, z = 247.5, f = "e", from = "Techbot", fromKind = "npc", fromRank = 1, fromId = 6231, fromNpcs = { { npc = 6231, npcName = "Techbot" } }, group = { kind = "elite", lvl = 26, rank = 1 } },
 						{ t = "collect", quest = 2926, title = "Gnogaine", item = 9284, itemName = "Full Leaden Collection Phial", count = 1, oi = 1, map = 1426, x = 21.81, y = 32.2, z = 261.6, f = "e", spotsPacked = "22,33.2,260.5,35,2;20.3,36.4,260.6,33,2;19.3,38.8,255.1,15,1", lvl = 26, note = "{quest:2926}: {item:9284}", from = "Irradiated Invader", fromKind = "npc", fromRank = 1, fromId = 6213, fromNpcs = { { npc = 6213, npcName = "Irradiated Invader" } }, group = { kind = "elite", lvl = 26, rank = 1 } },
@@ -5848,7 +5848,7 @@ do
 				{
 					title = "{area:133}",
 					note = "{area:133} is a dungeon for a group of five, about levels 25 to 34, and a full run takes about an hour and a half. Thermaplugg sits at the very end.",
-					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 31 } },
+					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 30 } },
 					goals = {
 						{ t = "enter", location = "Gnomeregan", area = 133, map = 1426, x = 22, y = 38.7, f = "e" },
 						{ t = "collect", quest = 2928, title = "Gyrodrillmatic Excavationators", item = 9309, itemName = "Robo-mechanical Guts", count = 4, oi = 1, map = 1426, x = 20.9, y = 36.02, z = 260.6, f = "e", spotsPacked = "19.5,37.7,257.2,89,4;20.76,32.09,247.5,57,2", lvl = 26, from = "Techbot", fromKind = "npc", fromRank = 1, fromAlso = "Caverndeep Invader", fromId = 6231, fromAlsoId = 6208, fromMore = 1, fromNpcs = { { npc = 6213, npcName = "Irradiated Invader" }, { npc = 6231, npcName = "Techbot" }, { npc = 6208, npcName = "Caverndeep Invader" } }, group = { kind = "elite", lvl = 26, rank = 1 } },
@@ -5859,7 +5859,7 @@ do
 				},
 				{
 					title = "{npc:1268}",
-					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 31 }, { k = "complete", q = 2926 } },
+					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 30 }, { k = "complete", q = 2926 } },
 					goals = {
 						{ t = "turnin", quest = 2926, title = "Gnogaine", npc = 1268, npcName = "Ozzie Togglevolt", map = 1426, x = 45.89, y = 49.39, z = 395.4, f = "e", note = "{npc:1268}, {area:131}" },
 					},
@@ -5867,28 +5867,28 @@ do
 				{
 					title = "{object:171524}",
 					note = "Back in {zone:1455}'s {object:171524}, hand in what you finished. {npc:6579} in {zone:1453} takes {quest:2928}.",
-					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 31 }, { k = "complete", q = 2922 } },
+					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 30 }, { k = "complete", q = 2922 } },
 					goals = {
 						{ t = "turnin", quest = 2922, title = "Save Techbot's Brain!", npc = 7944, npcName = "Tinkmaster Overspark", map = 1455, x = 69.55, y = 50.33, z = 502, f = "e" },
 					},
 				},
 				{
 					title = "{npc:6169}",
-					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 31 }, { k = "complete", q = 2924 } },
+					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 30 }, { k = "complete", q = 2924 } },
 					goals = {
 						{ t = "turnin", quest = 2924, title = "Essential Artificials", npc = 6169, npcName = "Klockmort Spannerspan", map = 1455, x = 67.92, y = 46.1, z = 502, f = "e", group = { kind = "dungeon", map = 90, name = "Gnomeregan" } },
 					},
 				},
 				{
 					title = "{npc:7950}",
-					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 31 }, { k = "complete", q = 2930 } },
+					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 30 }, { k = "complete", q = 2930 } },
 					goals = {
 						{ t = "turnin", quest = 2930, title = "Data Rescue", npc = 7950, npcName = "Master Mechanic Castpipe", map = 1455, x = 69.83, y = 48.1, z = 502, f = "e", group = { kind = "dungeon", map = 90, name = "Gnomeregan" } },
 					},
 				},
 				{
 					title = "{npc:7937}",
-					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 31 }, { k = "complete", q = 2929 } },
+					when = { { k = "dungeon", name = "Gnomeregan", map = 90 }, { k = "level", op = ">=", n = 30 }, { k = "complete", q = 2929 } },
 					goals = {
 						{ t = "turnin", quest = 2929, title = "The Grand Betrayal", npc = 7937, npcName = "High Tinker Mekkatorque", map = 1455, x = 68.75, y = 48.97, z = 506.1, f = "e", group = { kind = "dungeon", map = 90, name = "Gnomeregan" } },
 					},

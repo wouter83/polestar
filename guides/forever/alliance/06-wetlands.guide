@@ -903,7 +903,7 @@ step Grand Mason Marblesten
 
 step Ozzie Togglevolt
   when dungeon "Gnomeregan"
-  when level>=31
+  when level>=30
   when onquest 2927
   zone Dun Morogh
   tip Your Gnomeregan run: out of Ironforge's gate and down the road to Kharanos. Ozzie Togglevolt stands by the inn.
@@ -912,7 +912,7 @@ step Ozzie Togglevolt
 
 step Outside Gnomeregan
   when dungeon "Gnomeregan"
-  when level>=31
+  when level>=30
   zone Dun Morogh
   tip West along the road to Gnomeregan. Techbot roams outside the front gate: his Memory Core is for Tinkmaster Overspark. Ozzie's Leaden Collection Phial is filled from the irradiated gnomes outside the entrance.
   collect 9277 quest 2922                     -- Techbot's Memory Core
@@ -920,7 +920,7 @@ step Outside Gnomeregan
 
 step Gnomeregan
   when dungeon "Gnomeregan"
-  when level>=31
+  when level>=30
   zone Dun Morogh
   tip Gnomeregan is a dungeon for a group of five, about levels 25 to 34, and a full run takes about an hour and a half. Thermaplugg sits at the very end.
   enter "Gnomeregan" @22,38.7
@@ -931,14 +931,14 @@ step Gnomeregan
 
 step Ozzie Togglevolt
   when dungeon "Gnomeregan"
-  when level>=31
+  when level>=30
   when complete 2926
   zone Dun Morogh
   turnin 2926                                 -- Ozzie Togglevolt, Kharanos
 
 step Tinker Town
   when dungeon "Gnomeregan"
-  when level>=31
+  when level>=30
   when complete 2922
   zone Ironforge
   tip Back in Ironforge's Tinker Town, hand in what you finished. Shoni the Shilent in Stormwind takes Gyrodrillmatic Excavationators.
@@ -946,21 +946,21 @@ step Tinker Town
 
 step Klockmort Spannerspan
   when dungeon "Gnomeregan"
-  when level>=31
+  when level>=30
   when complete 2924
   zone Ironforge
   turnin 2924
 
 step Master Mechanic Castpipe
   when dungeon "Gnomeregan"
-  when level>=31
+  when level>=30
   when complete 2930
   zone Ironforge
   turnin 2930
 
 step High Tinker Mekkatorque
   when dungeon "Gnomeregan"
-  when level>=31
+  when level>=30
   when complete 2929
   zone Ironforge
   turnin 2929
