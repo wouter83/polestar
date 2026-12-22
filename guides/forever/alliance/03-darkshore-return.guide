@@ -218,6 +218,15 @@ step Darnassus
   zone Darnassus
   goto 35.8,11.6 "Mathrengyl Bearwalker"
 
+step Darnassus: Blackfathom Deeps quests
+  only NightElf,Skyborne,Druid
+  when dungeon "Blackfathom Deeps"
+  when level>=20
+  zone Darnassus
+  tip For your Blackfathom Deeps run (levels 22-28): Dawnwatcher Shaedlass and Argent Guard Manados in Darnassus each have a quest for it.
+  accept 1198                                 -- Dawnwatcher Shaedlass: In Search of Thaelrid
+  accept 1199                                 -- Argent Guard Manados: Twilight Falls
+
 step The Great Cat Spirit
   only Druid
   zone Darnassus

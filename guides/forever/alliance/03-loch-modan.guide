@@ -268,6 +268,13 @@ step Ironforge
   vendor nearest optional
   turnin 301                                  -- Prospector Stormpike, Hall of Explorers
 
+step Gerrig Bonegrip
+  when dungeon "Blackfathom Deeps"
+  when level>=18
+  zone Ironforge
+  tip For your Blackfathom Deeps run (levels 22-28): Gerrig Bonegrip in the Forlorn Cavern wants the Lorgalis Manuscript from the dungeon. The quest is a few levels above you, but you do it in the run, later.
+  accept 971                                  -- Knowledge in the Deeps
+
 step Tram to Stormwind
   zone Ironforge
   goto 78.0,51.4 "Tram to Stormwind"
@@ -616,6 +623,15 @@ step Class trainer
   zone Stormwind City
   tip Train on the way to the harbour: Old Town (Warriors, Rogues), the Cathedral of Light (Paladins, Priests), the Mage Quarter (Mages, Warlocks), the Dwarven District (Hunters).
   train class only Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock
+
+step Gnomeregan quests in Stormwind
+  when dungeon "Gnomeregan"
+  when level>=20
+  when !zone "Darkshore"
+  zone Stormwind City
+  tip For a Gnomeregan run (levels 25-34), later: Shoni the Shilent and Brother Sarno in Stormwind each have a quest for it. Both quests are well above your level now, but you do them in the dungeon.
+  accept 2928                                 -- Shoni the Shilent: Gyrodrillmatic Excavationators
+  accept 2923                                 -- Brother Sarno: Tinkmaster Overspark
 
 step Baros Alexston
   when dungeon "The Deadmines"

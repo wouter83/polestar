@@ -861,6 +861,13 @@ step Ironforge
   train class only Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock
   vendor nearest
 
+step Librarian Mae Paledust
+  when dungeon "Scarlet Monastery"
+  when level>=28
+  zone Ironforge
+  tip For a Scarlet Monastery run (levels 30-42), later: Librarian Mae Paledust in the Hall of Explorers wants the Mythology of the Titans from the Library.
+  accept 1050                                 -- Mythology of the Titans
+
 step High Explorer Magellas
   when dungeon "Excavation Site: Wetlands"
   when onquest 98824

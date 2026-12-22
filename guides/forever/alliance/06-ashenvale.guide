@@ -33,11 +33,11 @@ next forever/alliance/04-redridge-mountains
 # 03-darkshore-return), the run follows Ruuzel at the north end of the Zoram Strand, at about 24: the way
 # in is the sunken ruins' pit east of him. Gershala takes the brain stems on the Auberdine stop of
 # forever/alliance/06-wetlands (`when complete`), beside Terenthis: here, on the way to the boat, a stop
-# by her walks past Terenthis with Escape Through Force ready, which the route hands in there. Left
-# out: Knowledge in the Deeps (971: Gerrig Bonegrip in Ironforge, on the stop after the run; level 23,
-# 3+ levels over on the Ironforge stop of 03-loch-modan), In Search of Thaelrid, Twilight Falls and
-# Blackfathom Villainy (1198, 1199, 1200: Darnassus, off the route; Thaelrid stands inside), the Warlock's
-# Orb of Soran'ruk (1740, class guide).
+# by her walks past Terenthis with Escape Through Force ready, which the route hands in there. Fork
+# (dungeon-quests-15-30): Knowledge in the Deeps (971) is taken on the Ironforge stop of 03-loch-modan from
+# its minimum level (18), and In Search of Thaelrid and Twilight Falls (1198, 1199) on the Druids' Darnassus
+# stop of 03-darkshore-return; their hand-ins are left to the Dungeons page. Left out: Blackfathom Villainy
+# (1200: Thaelrid stands inside), the Warlock's Orb of Soran'ruk (1740, class guide).
 
 # ---------------------------------------------------------------- Darkshore
 
@@ -432,6 +432,14 @@ step Ironforge
   train class only Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock
   vendor nearest
 
+step Ironforge: Gnomeregan quests
+  when dungeon "Gnomeregan"
+  when level>=20
+  zone Ironforge
+  tip For a Gnomeregan run (levels 25-34): Gnoarn and High Tinker Mekkatorque in Tinker Town each have a quest for it.
+  accept 2927                                 -- Gnoarn: The Day After
+  accept 2929                                 -- High Tinker Mekkatorque: The Grand Betrayal
+
 step Buliwyf Stonehand
   only Warrior
   zone Ironforge
@@ -502,6 +510,14 @@ step Collin Mauren
   turnin 1075                             -- Collin Mauren
   level 20 only Warlock
   accept 1716 only Warlock                -- Gakin the Darkbinder: Takar the Seer in the Barrens takes it, later
+
+step Stormwind: Dalaran quests
+  when dungeon "City of Dalaran"
+  when level>=24
+  zone Stormwind City
+  tip For a run in the City of Dalaran (from level 28): High Sorcerer Andromath and Shylamiir in Stormwind each have a quest for it.
+  accept 92489                                -- High Sorcerer Andromath: Power Overwhelming
+  accept 92456                                -- Shylamiir: A Green Sample
 
 step Trade District
   note Next: training in Stormwind, then the road east through Elwynn and south to Duskwood.
