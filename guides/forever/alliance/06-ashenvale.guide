@@ -371,6 +371,13 @@ step Thelgen Rock
   tip Cave Stalkers and Leech Stalkers fill Thelgen Rock, the cave south-east of the excavation site. Careful: Highland Lurkers and Horrors, level 28 elites, walk the same cave among them: pull the stalkers one at a time and keep clear of the elites.
   collect 280319 quest 98282              -- Unruptured Stalker Gland
 
+step Mountaineer Rockgar
+  when onquest 468
+  zone Loch Modan
+  tip From Thelgen Rock south into the Dun Algaz pass and through it: Mountaineer Rockgar stands at Algaz Station, right where the pass comes out in Loch Modan. Hand in Kadrell's report, take The Algaz Gauntlet and do it on the way back through the pass.
+  turnin 468                                  -- Mountaineer Rockgar
+  accept 455                                  -- The Algaz Gauntlet
+
 step The Algaz Gauntlet
   when onquest 455
   zone Wetlands

@@ -108,8 +108,10 @@ step Mountaineer Stormpike
 
 step Mountaineer Rockgar
   when level>=19
+  when onquest 468
   zone Loch Modan
-  tip Mountaineer Rockgar stands right at Algaz Station: take The Algaz Gauntlet for your Wetlands pass after Ashenvale.
+  tip Mountaineer Rockgar stands right at Algaz Station: hand in Kadrell's report and take The Algaz Gauntlet for your Wetlands pass after Ashenvale.
+  turnin 468                                  -- Mountaineer Rockgar
   accept 455                                  -- Mountaineer Rockgar: worked on the Ashenvale guide's Wetlands Dun Algaz pass
 
 step Silver Stream Mine
@@ -214,6 +216,14 @@ step Thelsamar
   turnin 298                                  -- Jern Hornhelm
   accept 301                                  -- For Prospector Stormpike in Ironforge
   getfp "Thelsamar" npc 1572
+
+step Mountaineer Kadrell
+  when level>=19
+  when !onquest 455
+  when !turnedin 455
+  zone Loch Modan
+  tip Mountaineer Kadrell walks the road through Thelsamar. In Forever, Mountaineer Rockgar gives The Algaz Gauntlet only after this report: you hand it in at Algaz Station on your Wetlands pass after Ashenvale.
+  accept 468                                  -- Mountaineer Kadrell: Report to Mountaineer Rockgar
 
 step Mountaineer Ylva
   loop
