@@ -139,6 +139,24 @@ step Gershala Nightwhisper
   tip For your Blackfathom Deeps run, on the Zoram Strand in the next guide: Gershala Nightwhisper stands a short walk west of Terenthis.
   accept 1275                         -- Gershala Nightwhisper
 
+step Darnassus: Blackfathom Deeps quests for everyone
+  only !Druid
+  when dungeon "Blackfathom Deeps"
+  when level>=21
+  zone Darnassus
+  tip For your Blackfathom Deeps run: Dawnwatcher Shaedlass and Argent Guard Manados in Darnassus each have a quest for it. Night Elves fly from Auberdine to Rut'theran Village; everyone else takes the boat from the Auberdine dock. The pink portal in Rut'theran leads up into Darnassus.
+  fly "Rut'theran Village" only NightElf
+  accept 1198                                 -- Dawnwatcher Shaedlass: In Search of Thaelrid
+  accept 1199                                 -- Argent Guard Manados: Twilight Falls
+
+step Back to Auberdine
+  only !Druid
+  when dungeon "Blackfathom Deeps"
+  when level>=21
+  zone Darkshore
+  tip Back down the portal to Rut'theran Village, then the flight (Night Elves) or the boat back to Auberdine.
+  goto 36.4,45.6 "Auberdine flight master"
+
 # ---------------------------------------------------------------- The north coast
 
 step On the way
@@ -217,6 +235,15 @@ step Darnassus
   keep door the walking maps have no way up inside the druids' building: its south door first (#1338)
   zone Darnassus
   goto 35.8,11.6 "Mathrengyl Bearwalker"
+
+step Darnassus: Blackfathom Deeps quests
+  only NightElf,Skyborne,Druid
+  when dungeon "Blackfathom Deeps"
+  when level>=20
+  zone Darnassus
+  tip For your Blackfathom Deeps run (levels 22-28): Dawnwatcher Shaedlass and Argent Guard Manados in Darnassus each have a quest for it.
+  accept 1198                                 -- Dawnwatcher Shaedlass: In Search of Thaelrid
+  accept 1199                                 -- Argent Guard Manados: Twilight Falls
 
 step The Great Cat Spirit
   only Druid

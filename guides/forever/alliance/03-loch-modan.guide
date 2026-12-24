@@ -268,6 +268,13 @@ step Ironforge
   vendor nearest optional
   turnin 301                                  -- Prospector Stormpike, Hall of Explorers
 
+step Gerrig Bonegrip
+  when dungeon "Blackfathom Deeps"
+  when level>=18
+  zone Ironforge
+  tip For your Blackfathom Deeps run (levels 22-28): Gerrig Bonegrip in the Forlorn Cavern wants the Lorgalis Manuscript from the dungeon. The quest is a few levels above you, but you do it in the run, later.
+  accept 971                                  -- Knowledge in the Deeps
+
 step Tram to Stormwind
   zone Ironforge
   goto 78.0,51.4 "Tram to Stormwind"
@@ -492,6 +499,67 @@ step Gryan Stoutmantle
   tip Back north to Gryan Stoutmantle.
   turnin 155                                  -- Gryan Stoutmantle
 
+step Fly to Stormwind: Alba's dynamite
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92748
+  zone Westfall
+  tip For your Deadmines run: Alba Fairmoon's last quest, Destruction in Deadmines, opens after a few errands in Stormwind. Fly there now and back to Sentinel Hill before the run.
+  fly "Stormwind"
+
+step Sprite Jumpsprocket
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92748
+  zone Stormwind City
+  tip Sprite Jumpsprocket stands in the Dwarven District; Shoni the Shilent and Wilder Thistlenettle are close by and also have quests for the Deadmines.
+  turnin 92748                                -- Sprite Jumpsprocket
+  accept 92749                                -- A Dynamite Plan
+  accept 92750                                -- Detonation at a Distance
+  accept 2040                                 -- Shoni the Shilent: Underground Assault
+  accept 168                                  -- Wilder Thistlenettle: Collecting Memories
+  accept 167                                  -- Wilder Thistlenettle: Oh Brother...
+
+step Rough Dynamite
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92749
+  zone Stormwind City
+  tip A Dynamite Plan wants 10 Rough Dynamite. Buy them at the Auction House, or make them yourself with Engineering.
+  collect 4358 x10 quest 92749 @61.2,71.3 map 1453 -- Rough Dynamite: the Auction House
+
+step Jasper Fel
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92750
+  zone Stormwind City
+  turnin 92750                                -- Jasper Fel, Old Town
+  accept 92751                                -- Jasper Fel
+
+step Sprite Jumpsprocket
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92751
+  zone Stormwind City
+  turnin 92749                                -- Sprite Jumpsprocket
+  turnin 92751
+  accept 92752                                -- Explosive Consultation, for Alba Fairmoon
+  fly "Sentinel Hill"
+
+step Alba Fairmoon
+  when turnedin 65
+  when dungeon "The Deadmines"
+  when level>=20.3
+  when onquest 92752
+  zone Westfall
+  turnin 92752                                -- Alba Fairmoon
+  accept 92753                                -- Destruction in Deadmines
+
 step Deadmines quests
   when turnedin 65
   when dungeon "The Deadmines"
@@ -616,6 +684,15 @@ step Class trainer
   zone Stormwind City
   tip Train on the way to the harbour: Old Town (Warriors, Rogues), the Cathedral of Light (Paladins, Priests), the Mage Quarter (Mages, Warlocks), the Dwarven District (Hunters).
   train class only Warrior,Paladin,Hunter,Rogue,Priest,Mage,Warlock
+
+step Gnomeregan quests in Stormwind
+  when dungeon "Gnomeregan"
+  when level>=20
+  when !zone "Darkshore"
+  zone Stormwind City
+  tip For a Gnomeregan run (levels 25-34), later: Shoni the Shilent and Brother Sarno in Stormwind each have a quest for it. Both quests are well above your level now, but you do them in the dungeon.
+  accept 2928                                 -- Shoni the Shilent: Gyrodrillmatic Excavationators
+  accept 2923                                 -- Brother Sarno: Tinkmaster Overspark
 
 step Baros Alexston
   when dungeon "The Deadmines"

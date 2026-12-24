@@ -33,11 +33,11 @@ next forever/alliance/04-redridge-mountains
 # 03-darkshore-return), the run follows Ruuzel at the north end of the Zoram Strand, at about 24: the way
 # in is the sunken ruins' pit east of him. Gershala takes the brain stems on the Auberdine stop of
 # forever/alliance/06-wetlands (`when complete`), beside Terenthis: here, on the way to the boat, a stop
-# by her walks past Terenthis with Escape Through Force ready, which the route hands in there. Left
-# out: Knowledge in the Deeps (971: Gerrig Bonegrip in Ironforge, on the stop after the run; level 23,
-# 3+ levels over on the Ironforge stop of 03-loch-modan), In Search of Thaelrid, Twilight Falls and
-# Blackfathom Villainy (1198, 1199, 1200: Darnassus, off the route; Thaelrid stands inside), the Warlock's
-# Orb of Soran'ruk (1740, class guide).
+# by her walks past Terenthis with Escape Through Force ready, which the route hands in there. Fork
+# (dungeon-quests-15-30): Knowledge in the Deeps (971) is taken on the Ironforge stop of 03-loch-modan from
+# its minimum level (18), and In Search of Thaelrid and Twilight Falls (1198, 1199) on the Druids' Darnassus
+# stop of 03-darkshore-return; their hand-ins are left to the Dungeons page. Left out: Blackfathom Villainy
+# (1200: Thaelrid stands inside), the Warlock's Orb of Soran'ruk (1740, class guide).
 
 # ---------------------------------------------------------------- Darkshore
 
@@ -152,7 +152,7 @@ step Ruuzel
 
 step Blackfathom Deeps
   when dungeon "Blackfathom Deeps"
-  when level>=25.2
+  when level>=23
   when onquest 1275
   zone Ashenvale
   tip Blackfathom Deeps is a dungeon for a group of five, about levels 22 to 30, and a full run takes about an hour. The way in is the sunken ruins at the north end of the strand: go down the stairs into the pit, swim through the tunnels under the wall, past the blue crystals, to the portal.
@@ -432,6 +432,30 @@ step Ironforge
   train class only Warrior,Paladin,Hunter,Rogue,Priest,Shaman,Mage,Warlock
   vendor nearest
 
+step Tinkmaster Overspark
+  when dungeon "Gnomeregan"
+  when onquest 2923
+  zone Ironforge
+  tip Brother Sarno's letter goes to Tinkmaster Overspark in Tinker Town.
+  turnin 2923                                 -- Tinkmaster Overspark
+  accept 2922                                 -- Save Techbot's Brain!
+
+step Ironforge: Gnomeregan quests
+  when dungeon "Gnomeregan"
+  when level>=20
+  zone Ironforge
+  tip For a Gnomeregan run (levels 25-34): Gnoarn and High Tinker Mekkatorque in Tinker Town each have a quest for it.
+  accept 2927                                 -- Gnoarn: The Day After
+  accept 2929                                 -- High Tinker Mekkatorque: The Grand Betrayal
+
+step Ironforge: more Gnomeregan quests
+  when dungeon "Gnomeregan"
+  when level>=25
+  zone Ironforge
+  tip Klockmort Spannerspan and Master Mechanic Castpipe stand in Tinker Town too.
+  accept 2924                                 -- Klockmort Spannerspan: Essential Artificials
+  accept 2930                                 -- Master Mechanic Castpipe: Data Rescue
+
 step Buliwyf Stonehand
   only Warrior
   zone Ironforge
@@ -502,6 +526,23 @@ step Collin Mauren
   turnin 1075                             -- Collin Mauren
   level 20 only Warlock
   accept 1716 only Warlock                -- Gakin the Darkbinder: Takar the Seer in the Barrens takes it, later
+
+step Shoni the Shilent
+  when dungeon "Gnomeregan"
+  when level>=20
+  when !onquest 2928
+  when !turnedin 2928
+  zone Stormwind City
+  tip For a Gnomeregan run: Shoni the Shilent in Stormwind's Dwarven District, if you did not take her quest on the last visit.
+  accept 2928                                 -- Gyrodrillmatic Excavationators
+
+step Stormwind: Dalaran quests
+  when dungeon "City of Dalaran"
+  when level>=24
+  zone Stormwind City
+  tip For a run in the City of Dalaran (from level 28): High Sorcerer Andromath and Shylamiir in Stormwind each have a quest for it.
+  accept 92489                                -- High Sorcerer Andromath: Power Overwhelming
+  accept 92456                                -- Shylamiir: A Green Sample
 
 step Trade District
   note Next: training in Stormwind, then the road east through Elwynn and south to Duskwood.

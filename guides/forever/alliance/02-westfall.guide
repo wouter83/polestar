@@ -547,6 +547,14 @@ step Stormwind
   turnin 97234                                -- Donyal Tovald, in Stormwind Keep's Royal Library
   turnin 399                                  -- Baros Alexston, Cathedral Square
 
+step Wilder Thistlenettle
+  when dungeon "The Deadmines"
+  when level>=15
+  zone Stormwind City
+  tip For your Deadmines run (levels 16-21): Wilder Thistlenettle in Stormwind has two quests for it. Hand them in to him after the run.
+  accept 168                                  -- Collecting Memories
+  accept 167                                  -- Oh Brother...
+
 step Gelman Stonehand
   when onquest 97923
   when complete 97923

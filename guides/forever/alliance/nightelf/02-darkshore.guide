@@ -305,6 +305,15 @@ step Baros Alexston
   accept 97926 optional                       -- Baros Alexston: Making Do, for Thundris on your next Darkshore visit
   accept 399
 
+step Wilder Thistlenettle
+  only NightElf
+  when dungeon "The Deadmines"
+  when level>=15
+  zone Stormwind City
+  tip For your Deadmines run (levels 16-21): Wilder Thistlenettle in Stormwind has two quests for it. Hand them in to him after the run.
+  accept 168                                  -- Collecting Memories
+  accept 167                                  -- Oh Brother...
+
 step Woo Ping
   only Warrior,NightElf
   zone Stormwind City

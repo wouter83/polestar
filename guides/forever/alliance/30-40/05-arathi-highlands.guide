@@ -281,6 +281,13 @@ step Dalaran
   turnin 602                          -- Archmage Ansirem Runeweaver
   accept 603                          -- For Catelyn the Blade in Booty Bay: keep it
 
+step Magus Olvek
+  when dungeon "Scarlet Monastery"
+  when level>=30
+  zone Alterac Mountains
+  tip For a Scarlet Monastery run (levels 30-42): Magus Olvek has a quest for it.
+  accept 96800                                -- Past Due
+
 step Image of Archmage Modera
   when dungeon "City of Dalaran"
   when level>=31.7
